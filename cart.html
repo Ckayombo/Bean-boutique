@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | Bean Boutique</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        
+        .clear-cart-btn {
+            width: 100%;
+            padding: 12px;
+            background: #e74c3c;
+            color: var(--white);
+            border: none;
+            border-radius: 5px;
+            margin-top: 10px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.3s ease;
+        }
+
+        .clear-cart-btn:hover {
+            background: #c0392b;
+        }
+
+        .empty-cart {
+            text-align: center;
+            padding: 40px;
+            font-size: 1.2rem;
+            color: var(--text);
+            background: var(--white);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Bean Boutique</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="coffee.html">Our Coffees</a></li>
+                <li><a href="equipment.html">Brewing Gear</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="offers.html">Special Offers</a></li>
+                <li class="cart-preview">
+                    <a href="cart.html" class="cart-link active">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="cart-container">
+        <div class="container">
+            <h1>Your Shopping Cart</h1>
+            
+            <div class="cart-wrapper">
+                <div class="cart-items">
+                    
+                    <p class="empty-cart">Your cart is empty</p>
+                </div>
+
+                <div class="cart-summary" style="display: none;">
+                    <h2>Order Summary</h2>
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span class="subtotal">$0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span class="shipping">$0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax</span>
+                        <span class="tax">$0.00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span class="total">$0.00</span>
+                    </div>
+                    <button class="checkout-btn">Proceed to Checkout</button>
+                    <button class="clear-cart-btn">Clear Cart</button>
+                    <p class="continue-shopping"><a href="index.html">Continue Shopping</a></p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-section">
+                <h3>Bean Boutique</h3>
+                <p>79s Tokyo Way<br>Cruville, VD 79</p>
+            </div>
+            <div class="footer-section">
+                <h3>Hours</h3>
+                <p>Mon-Fri: 08:00 - 20:30<br>Sat-Sun: 09:00 - 16:00</p>
+            </div>
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Bean Boutique. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        
+        let cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
+
+        function updateCart() {
+            const cartItemsContainer = document.querySelector('.cart-items');
+            const cartSummary = document.querySelector('.cart-summary');
+            
+            
+            localStorage.setItem('cartItems', JSON.stringify(cartItems));
+            
+            
+            const totalItems = cartItems.reduce((total, item) => total + item.quantity, 0);
+            document.querySelector('.cart-count').textContent = totalItems;
+            
+            
+            cartItemsContainer.innerHTML = '';
+            
+            if (cartItems.length === 0) {
+                cartItemsContainer.innerHTML = '<p class="empty-cart">Your cart is empty</p>';
+                cartSummary.style.display = 'none';
+                return;
+            }
+            
+        
+            cartSummary.style.display = 'block';
+            
+            
+            const subtotal = cartItems.reduce((total, item) => total + (item.price * item.quantity), 0);
+            const shipping = 5.99;
+            const tax = subtotal * 0.0835;
+            const total = subtotal + shipping + tax;
+            
+            
+            document.querySelector('.subtotal').textContent = `$${subtotal.toFixed(2)}`;
+            document.querySelector('.shipping').textContent = `$${shipping.toFixed(2)}`;
+            document.querySelector('.tax').textContent = `$${tax.toFixed(2)}`;
+            document.querySelector('.total').textContent = `$${total.toFixed(2)}`;
+            
+            
+            cartItems.forEach((item, index) => {
+                const cartItemElement = document.createElement('div');
+                cartItemElement.className = 'cart-item';
+                const itemTotal = item.price * item.quantity;
+                
+                cartItemElement.innerHTML = `
+                    <img src="${item.image}" alt="${item.name}">
+                    <div class="item-details">
+                        <h3>${item.name}</h3>
+                        <p>${item.description || ''}</p>
+                        <div class="price">$${item.price.toFixed(2)}</div>
+                    </div>
+                    <div class="item-quantity">
+                        <button class="quantity-btn minus" data-index="${index}">-</button>
+                        <input type="number" value="${item.quantity}" min="1" data-index="${index}">
+                        <button class="quantity-btn plus" data-index="${index}">+</button>
+                    </div>
+                    <div class="item-total">$${itemTotal.toFixed(2)}</div>
+                    <button class="remove-item" data-index="${index}"><i class="fas fa-times"></i></button>
+                `;
+                
+                cartItemsContainer.appendChild(cartItemElement);
+            });
+            
+            
+            document.querySelectorAll('.quantity-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const index = parseInt(this.dataset.index);
+                    if (this.classList.contains('minus')) {
+                        if (cartItems[index].quantity > 1) {
+                            cartItems[index].quantity--;
+                        }
+                    } else {
+                        cartItems[index].quantity++;
+                    }
+                    updateCart();
+                });
+            });
+            
+            document.querySelectorAll('.remove-item').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    removeFromCart(parseInt(this.dataset.index));
+                });
+            });
+        }
+
+        function removeFromCart(index) {
+            if (index >= 0 && index < cartItems.length) {
+                cartItems.splice(index, 1);
+                updateCart();
+            }
+        }
+
+        function clearCart() {
+            cartItems = [];
+            updateCart();
+            alert('Cart cleared!');
+        }
+
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            updateCart();
+            
+            
+            document.querySelector('.clear-cart-btn').addEventListener('click', clearCart);
+            
+            
+            document.querySelector('.checkout-btn').addEventListener('click', function() {
+                if (cartItems.length === 0) {
+                    alert('Your cart is empty!');
+                    return;
+                }
+                alert('Proceeding to checkout!');
+            });
+        });
+    </script>
+</body>
+</html>

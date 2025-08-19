@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brewing Equipment | Bean Boutique</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Bean Boutique</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="coffee.html">Our Coffees</a></li>
+                <li><a href="equipment.html" class="active">Brewing Gear</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="offers.html">Special Offers</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="equipment-hero">
+        <div class="container">
+            <h1>Brewing Equipment</h1>
+            <p>Quality tools for the perfect cup every time</p>
+        </div>
+    </header>
+
+    <section class="equipment-section">
+        <div class="container">
+            <div class="equipment-filter">
+                <select id="equipmentType">
+                    <option value="all">All Equipment</option>
+                    <option value="espresso">Espresso Machines</option>
+                    <option value="pour-over">Pour Over</option>
+                    <option value="french-press">French Press</option>
+                    <option value="grinders">Grinders</option>
+                    <option value="accessories">Accessories</option>
+                </select>
+            </div>
+
+            <div class="equipment-grid">
+                
+                <div class="equipment-item" data-type="espresso">
+                    <img src="https://www.nationwidecoffee.co.uk/_app_/resources/images/www.nationwidecoffee.co.uk/main/template/machines/espresso/premium/NC1-premium-highgroup-large.jpg" alt="Premium Espresso Machine">
+                    <div class="equipment-details">
+                        <h3>Premium Espresso Machine</h3>
+                        <div class="price">$599.79</div>
+                        <p class="description">Commercial-grade espresso machine with steam wand and precision temperature control.</p>
+                        <ul class="features">
+                            <li>15-bar pressure pump</li>
+                            <li>Stainless steel construction</li>
+                            <li>Milk frothing system</li>
+                        </ul>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="equipment-item" data-type="espresso">
+                    <img src="https://voltagecoffee.com/wp-content/uploads/2020/02/Water-Temperature.jpg" alt="Compact Espresso Maker">
+                    <div class="equipment-details">
+                        <h3>Compact Espresso Maker</h3>
+                        <div class="price">$199.00</div>
+                        <p class="description">Perfect for small spaces without compromising on quality.</p>
+                        <ul class="features">
+                            <li>20-bar pressure system</li>
+                            <li>Removable water tank</li>
+                            <li>Fast heat-up time</li>
+                        </ul>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                
+                <div class="equipment-item" data-type="pour-over">
+                    <img src="https://www.davescoffee.com/cdn/shop/products/116030860368003p_478x478.jpg?v=1511126371" alt="Classic Chemex">
+                    <div class="equipment-details">
+                        <h3>Classic Chemex</h3>
+                        <div class="price">$49.19</div>
+                        <p class="description">Iconic pour-over coffee maker for clean, flavorful brews.</p>
+                        <ul class="features">
+                            <li>6-cup capacity</li>
+                            <li>Borosilicate glass</li>
+                            <li>Includes wooden collar and tie</li>
+                        </ul>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="equipment-item" data-type="pour-over">
+                    <img src="https://cdn.shopify.com/s/files/1/0330/7333/products/V60-02_Clear_with_V60_RANGE_SERVER_-_IMG_9996_reds_reduced.jpg?v=1391574133" alt="Hario V60 Dripper">
+                    <div class="equipment-details">
+                        <h3>Hario V60 Dripper</h3>
+                        <div class="price">$24.70</div>
+                        <p class="description">The perfect tool for precision pour-over brewing.</p>
+                        <ul class="features">
+                            <li>Ceramic construction</li>
+                            <li>Spiral ribs for optimal extraction</li>
+                            <li>Includes 100 filters</li>
+                        </ul>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                
+                <div class="equipment-item" data-type="french-press">
+                    <img src="https://i.pinimg.com/originals/89/68/2e/89682eab9ae84e55fc88123185fd2364.png" alt="Classic French Press">
+                    <div class="equipment-details">
+                        <h3>Classic French Press</h3>
+                        <div class="price">$34.20</div>
+                        <p class="description">Simple, elegant design for full-bodied coffee.</p>
+                        <ul class="features">
+                            <li>34 oz capacity</li>
+                            <li>Stainless steel frame</li>
+                            <li>Heat-resistant glass</li>
+                        </ul>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+            
+                <div class="equipment-item" data-type="grinders">
+                    <img src="https://eadn-wc05-707714.nxedge.io/cdn/media/catalog/product/cache/1e92cb92f6cdc27d285ff0da8b2b8583/8/7/8717000-main.jpg" alt="Conical Burr Grinder">
+                    <div class="equipment-details">
+                        <h3>Conical Burr Grinder</h3>
+                        <div class="price">$129.50</div>
+                        <p class="description">Consistent grind for all brewing methods.</p>
+                        <ul class="features">
+                            <li>40 grind settings</li>
+                            <li>Low noise operation</li>
+                            <li>200g bean capacity</li>
+                        </ul>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="equipment-item" data-type="grinders">
+                    <img src="https://m.media-amazon.com/images/I/417NVTruU6L._SL500_.jpg" alt="Premium Hand Grinder">
+                    <div class="equipment-details">
+                        <h3>Premium Hand Grinder</h3>
+                        <div class="price">$89.30</div>
+                        <p class="description">Portable precision grinding for coffee enthusiasts.</p>
+                        <ul class="features">
+                            <li>Ceramic burrs</li>
+                            <li>Adjustable grind size</li>
+                            <li>Compact and lightweight</li>
+                        </ul>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                
+                <div class="equipment-item" data-type="accessories">
+                    <img src="https://m.media-amazon.com/images/I/413EQ2l3nXL.jpg" alt="Digital Coffee Scale">
+                    <div class="equipment-details">
+                        <h3>Digital Coffee Scale</h3>
+                        <div class="price">$49.99</div>
+                        <p class="description">Precision measurements for perfect brews every time.</p>
+                        <ul class="features">
+                            <li>0.1g resolution</li>
+                            <li>Built-in timer</li>
+                            <li>Auto-off function</li>
+                        </ul>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="equipment-item" data-type="accessories">
+                    <img src="https://m.media-amazon.com/images/I/71J6+-PAnAL._AC_SL1500_.jpg" alt="Espresso Tamper">
+                    <div class="equipment-details">
+                        <h3>Professional Espresso Tamper</h3>
+                        <div class="price">$39.99</div>
+                        <p class="description">Perfectly compact your espresso grounds.</p>
+                        <ul class="features">
+                            <li>58mm stainless steel base</li>
+                            <li>Ergonomic wooden handle</li>
+                            <li>Weighted for consistent pressure</li>
+                        </ul>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="equipment-item" data-type="accessories">
+                    <img src="https://m.media-amazon.com/images/I/710wDd8nviL._AC_UL400_.jpg" alt="Electric Milk Frother">
+                    <div class="equipment-details">
+                        <h3>Electric Milk Frother</h3>
+                        <div class="price">$29.99</div>
+                        <p class="description">Create cafe-quality frothed milk at home.</p>
+                        <ul class="features">
+                            <li>One-touch operation</li>
+                            <li>Hot and cold frothing</li>
+                            <li>Non-stick interior</li>
+                        </ul>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="equipment-item" data-type="accessories">
+                    <img src="https://prolabscientific.com/images/product/P/HI%20935012.jpg" alt="Brewing Thermometer">
+                    <div class="equipment-details">
+                        <h3>Brewing Thermometer</h3>
+                        <div class="price">$19.99</div>
+                        <p class="description">Monitor your water temperature for optimal extraction.</p>
+                        <ul class="features">
+                            <li>Clip-on design</li>
+                            <li>Easy-to-read display</li>
+                            <li>Waterproof</li>
+                        </ul>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="map-section">
+        <div class="container">
+            <h2>Visit Our Shop</h2>
+            <div class="map-container">
+                
+                <iframe src="https://maps.google.com/maps?q=coffee+shop&output=embed" 
+                        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-section">
+                <h3>Bean Boutique</h3>
+                <p>79s tokyo way<br>Cruville, VD 79</p>
+            </div>
+            <div class="footer-section">
+                <h3>Hours</h3>
+                <p>Mon-Fri: 08:00 - 20:30<br>Sat-Sun: 08:00 - 16:00</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Bean Boutique. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+    
+        document.getElementById('equipmentType').addEventListener('change', function() {
+            const type = this.value;
+            const items = document.querySelectorAll('.equipment-item');
+            
+            items.forEach(item => {
+                if (type === 'all' || item.dataset.type === type) {
+                    item.style.display = 'flex';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+
+        
+        document.querySelectorAll('.add-to-cart').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const itemName = this.closest('.equipment-item').querySelector('h3').textContent;
+                alert(`${itemName} added to your cart!`);
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Coffees | Bean Boutique</title>
+     <link rel="stylesheet" href="styles.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Bean Boutique</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="coffee.html" class="active">Our Coffees</a></li>
+                <li><a href="equipment.html">Brewing Gear</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="offers.html">Special Offers</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section class="search-section">
+        <div class="container">
+            <h1>Our Coffee Selection</h1>
+            <div class="search-bar">
+                <input type="text" id="coffeeSearch" placeholder="Search coffees...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-options">
+                <button class="filter-btn active" data-filter="all">All Coffees</button>
+                <button class="filter-btn" data-filter="single">Single Origin</button>
+                <button class="filter-btn" data-filter="blend">Blends</button>
+                <button class="filter-btn" data-filter="dark">Dark Roast</button>
+                <button class="filter-btn" data-filter="medium">Medium Roast</button>
+                <button class="filter-btn" data-filter="light">Light Roast</button>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="coffee-grid">
+        <div class="container">
+            <div class="grid">
+                
+                <div class="coffee-item" data-category="single light">
+                    <img src="https://www.thejavabeancafe.net/uploads/4/4/5/4/44540227/s340903176322293040_p9_i2_w1920.jpeg" alt="Ethiopian Yirgacheffe">
+                    <h3>Ethiopian Yirgacheffe</h3>
+                    <p class="origin">Single Origin - Ethiopia</p>
+                    <p class="tasting-notes">Floral, citrus, tea-like</p>
+                    <p class="roast-level">Light Roast</p>
+                    <div class="price">$14.59 / 12oz</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                
+                
+                <div class="coffee-item" data-category="single medium">
+                    <img src="https://th.bing.com/th/id/OIP.kgoGM2UYm0i0TU-2NiReHAHaHa?rs=1&pid=ImgDetMain" alt="Colombian Supremo">
+                    <h3>Colombian Supremo</h3>
+                    <p class="origin">Single Origin - Colombia</p>
+                    <p class="tasting-notes">Caramel, nutty, chocolate</p>
+                    <p class="roast-level">Medium Roast</p>
+                    <div class="price">$12.00 / 12oz</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+               
+<div class="coffee-item" data-category="blend medium">
+    <img src="https://safacts.co.za/wp-content/uploads/2022/10/image-780-300x300.png" alt="Ricoffy">
+    <h3>Ricoffy</h3>
+    <p class="origin">Blend - South Africa</p>
+    <p class="tasting-notes">Smooth, rich, malted flavor</p>
+    <p class="roast-level">Medium Roast</p>
+    <div class="price">$9.50 / 200g</div>
+    <button class="add-to-cart">Add to Cart</button>
+</div>
+
+
+ 
+<div class="equipment-item" data-category="brewing-essentials">
+   <img src="https://www.coveredbridgecoffeeroasters.com/uploads/4/8/3/0/48308937/s650739816109087023_p175_i2_w660.png" alt="Classic French Press">
+    <div class="equipment-details">
+        <h3>Classic French Press</h3>
+        <p class="equipment-type">Brewing Device</p>
+        <p class="features">Stainless steel filter, heat-resistant glass, 1L capacity</p>
+        <p class="best-for">Perfect for bold, full-bodied coffee</p>
+        <div class="price">$30.40</div>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+</div> 
+
+
+<div class="coffee-item" data-category="blend medium">
+    <img src="https://www.ohhoexpress.online/image/admin/NST0020.jpg" alt="Nescafe">
+    <h3>Nescafe</h3>
+    <p class="origin">Blend - Global</p>
+    <p class="tasting-notes">Bold, smooth, satisfying flavor</p>
+    <p class="roast-level">Medium Roast</p>
+    <div class="price">$10.99 / 200g</div>
+    <button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="coffee-item" data-category="single dark">
+    <img src="https://th.bing.com/th/id/OIP.sjkwtF6Q1tmhvrwu9VK8XwHaHa?rs=1&pid=ImgDetMain" alt="Espresso">
+    <h3>Espresso</h3>
+    <p class="origin">Single Origin - Italy</p>
+    <p class="tasting-notes">Rich, bold, intense flavor</p>
+    <p class="roast-level">Dark Roast</p>
+    <div class="price">$11.89 / 200g</div>
+    <button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="coffee-item" data-category="blend medium">
+    <img src="https://dairyfarmersofcanada.ca/sites/default/files/image_file_browser/conso_recipe/2022/Capuccino.jpg" alt="Cappuccino">
+    <h3>Cappuccino</h3>
+    <p class="origin">Blend - Italy</p>
+    <p class="tasting-notes">Creamy, smooth, balanced flavor</p>
+    <p class="roast-level">Medium Roast</p>
+    <div class="price">$12.49 / 200g</div>
+    <button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="coffee-item" data-category="blend medium">
+    <img src="https://www.foodandwine.com/thmb/CCe2JUHfjCQ44L0YTbCu97ukUzA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Partners-Latte-FT-BLOG0523-09569880de524fe487831d95184495cc.jpg" alt="Latte">
+    <h3>Latte</h3>
+    <p class="origin">Blend - Italy</p>
+    <p class="tasting-notes">Mild, creamy, slightly sweet</p>
+    <p class="roast-level">Medium Roast</p>
+    <div class="price">$12.10 / 200g</div>
+    <button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="coffee-item" data-category="single medium">
+    <img src="https://th.bing.com/th/id/OIP.EKUNuvaTKC8wV7YsJPU_mQHaHa?rs=1&pid=ImgDetMain" alt="Drip Coffee">
+    <h3>Drip Coffee</h3>
+    <p class="origin">Single Origin - Colombia</p>
+    <p class="tasting-notes">Smooth, mellow, chocolatey flavor</p>
+    <p class="roast-level">Medium Roast</p>
+    <div class="price">$10.49 / 200g</div>
+    <button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="coffee-item" data-category="single medium">
+    <img src="https://th.bing.com/th/id/OIP.Y4wbU7_3_dbZgvN8ZZKIuAHaGN?rs=1&pid=ImgDetMain" alt="Honey Press">
+    <h3>Honey Press</h3>
+    <p class="origin">Single Origin - Costa Rica</p>
+    <p class="tasting-notes">Sweet, syrupy, fruity notes</p>
+    <p class="roast-level">Medium Roast</p>
+    <div class="price">$13.49 / 200g</div>
+    <button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="coffee-item" data-category="blend light">
+    <img src="https://www.windingcreekranch.org/wp-content/uploads/2022/05/Homemade-iced-coffee-1200-1200.jpg" alt="Iced Coffee">
+    <h3>Iced Coffee</h3>
+    <p class="origin">Blend - Global</p>
+    <p class="tasting-notes">Refreshing, crisp, lightly sweet</p>
+    <p class="roast-level">Light Roast</p>
+    <div class="price">$11.79 / 200g</div>
+    <button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="coffee-item" data-category="blend medium">
+    <img src="https://thegoldenlamb.com/wp-content/uploads/2023/07/what-is-a-mocha-1024x640.jpg" alt="Mocha">
+    <h3>Mocha</h3>
+    <p class="origin">Blend - Global</p>
+    <p class="tasting-notes">Chocolatey, rich, sweet flavor</p>
+    <p class="roast-level">Medium Roast</p>
+    <div class="price">$12.98 / 200g</div>
+    <button class="add-to-cart">Add to Cart</button>
+</div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="social-feed">
+        <div class="container">
+            <h2>Join Our Coffee Community</h2>
+            
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="container">
+            <div class="footer-section">
+                <h3>Bean Boutique</h3>
+                <p>79s Tokyo WaY<br>Cruville, VD 79</p>
+                
+            <div class="footer-section">
+                <h3>Hours</h3>
+                <p>Mon-Fri: 08:00 - 20:30<br>Sat-Sun: 08:00 - 16:00</p>
+            </div>
+            <h3>Connect</h3>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        <div class="copyright">
+            <p>&copy; 2024 Bean Boutique. All rights reserved.</p>
+        </div>
+       
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+    
+        document.getElementById('coffeeSearch').addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            const coffeeItems = document.querySelectorAll('.coffee-item');
+            
+            coffeeItems.forEach(item => {
+                const text = item.textContent.toLowerCase();
+                if (text.includes(searchTerm)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+
+        
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                const filter = this.dataset.filter;
+                const coffeeItems = document.querySelectorAll('.coffee-item');
+                
+                coffeeItems.forEach(item => {
+                    if (filter === 'all' || item.dataset.category.includes(filter)) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+    
+        document.querySelectorAll('.add-to-cart').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const coffeeName = this.parentElement.querySelector('h3').textContent;
+                alert(`${coffeeName} added to your cart!`);
+            
+            });
+        });
+    </script>
+</body>
+</html>
